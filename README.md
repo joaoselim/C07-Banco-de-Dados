@@ -41,8 +41,3 @@ A tabela `inscricao_equipe` é utilizada como tabela intermediária para represe
 - Um usuário pode realizar várias submissões.
 - Um desafio pode receber várias submissões.
 - Uma equipe pode participar de várias competições, e uma competição pode possuir várias equipes.
-
-## Arquivos do repositório
-
-- `README.md` — descrição geral do projeto.
-- Arquivo `.mwb` — modelagem do banco de dados desenvolvida no MySQL Workbench.
